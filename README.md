@@ -31,7 +31,7 @@ cd IHC-SpaceGame
 3. Seleccionar la carpeta del proyecto:
 
 ```
-IHC-Project
+IHC-SpaceGame
 ```
 
 4. Abrir el proyecto con la versión correcta de Unity.
